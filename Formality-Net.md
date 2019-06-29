@@ -7,10 +7,10 @@ In our implementation, `CON`, `OP1`, `OP2` and `ITE` require 128 bits, while `NU
 (TODO)
 
 ### Node types
-![a](https://github.com/moonad/Formality/blob/master/FM-Core/images/fm-net-node-types.png)
+![node_types](https://github.com/moonad/Formality/blob/master/docs/images/fm-net-compilation.png)
 
 ### Rewrite rules
-![b](https://github.com/moonad/Formality/blob/master/FM-Core/images/fm-net-rewrite-rules.png)
+![rewrite_rules](https://github.com/moonad/Formality/blob/master/docs/images/fm-net-rewrite-rules.png)
 
 ### Compilation
-![c](https://github.com/moonad/Formality/blob/master/FM-Core/images/fm-net-compilation.png)
+![compilation](https://github.com/moonad/Formality/blob/master/docs/images/fm-net-compilation.png)
